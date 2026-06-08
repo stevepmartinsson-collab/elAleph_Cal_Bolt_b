@@ -98,11 +98,11 @@ export const Calendar = ({ onSelectDay }: { onSelectDay?: (day: string, roomId: 
       case 'booked':
         return 'bg-[#4db8ff]';
       case 'requested':
-        return 'bg-[#fef3c6]';
+        return 'bg-[#a1e2bf]';
       case 'blocked':
         return 'bg-gray-400';
       default:
-        return 'bg-[#dcfce7]';
+        return 'bg-[#fceba5]';
     }
   };
 
@@ -194,11 +194,11 @@ export const Calendar = ({ onSelectDay }: { onSelectDay?: (day: string, roomId: 
           <div className="mt-6 pt-4 border-t border-gray-200">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm">
               <div className="flex items-center gap-2">
-                <div className="w-4 h-4 bg-[#dcfce7] border border-gray-200 rounded"></div>
+                <div className="w-4 h-4 bg-[#fceba5] border border-gray-200 rounded"></div>
                 <span>Available</span>
               </div>
               <div className="flex items-center gap-2">
-                <div className="w-4 h-4 bg-[#fef3c6] border border-gray-200 rounded"></div>
+                <div className="w-4 h-4 bg-[#a1e2bf] border border-gray-200 rounded"></div>
                 <span>Requested</span>
               </div>
               <div className="flex items-center gap-2">
